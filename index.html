@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Registro de incidencias</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="js/core.js"></script>
+  <script defer src="js/app.js"></script>
+  <!-- Las mejoras se incorporan como módulos independientes. -->
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header><div class="shell top"><div class="brand">Mantenimiento de software</div><span class="tag">Proyecto académico</span></div></header>
+  <main id="contenido" class="shell">
+    <section class="intro"><div><p class="eyebrow">Seguimiento de reportes</p><h1>Registro de incidencias</h1><p class="muted">Organiza los problemas reportados y consulta su avance.</p></div><div id="toolbar"></div></section>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <div id="storage-warning" class="warning" role="alert" hidden></div>
+    <section class="metrics" aria-label="Resumen de incidencias">
+      <div><span>Total</span><strong id="total">0</strong></div>
+      <div><span>Pendientes</span><strong id="pending">0</strong></div>
+      <div><span>En proceso</span><strong id="progress">0</strong></div>
+      <div><span>Resueltas</span><strong id="resolved">0</strong></div>
+    </section>
+    <section id="editor" class="panel" aria-labelledby="editor-title" hidden></section>
+    <section class="panel" aria-labelledby="list-title">
+      <div class="list-heading"><h2 id="list-title">Incidencias reportadas</h2><span id="result-count" class="muted"></span></div>
+      <div id="filters"></div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Incidencia</th><th scope="col">Prioridad</th><th scope="col">Estado</th><th scope="col" id="actions-heading" hidden>Acciones</th></tr></thead><tbody id="incident-list"></tbody></table></div>
+      <p id="empty" class="empty" hidden>No hay incidencias que coincidan con la consulta.</p>
+    </section>
+    <footer><p>Los registros iniciales son ejemplos ficticios para practicar.</p><p id="storage-info">Sesión de trabajo local.</p></footer>
+  </main>
+</body></html>

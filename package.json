@@ -1,0 +1,1 @@
+{"name":"registro-incidencias-mantenimiento","version":"1.0.0","private":true,"description":"Proyecto académico de mantenimiento y control de versiones","scripts":{"test":"node --test tests/core.test.cjs"},"engines":{"node":">=18"}}
