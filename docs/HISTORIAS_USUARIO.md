@@ -1,14 +1,14 @@
 # Historias de usuario
 
-Estado de preparación: las cinco implementaciones asistidas están disponibles. Su incorporación, revisión y evidencias por los estudiantes en GitHub están pendientes.
+Estado: cinco historias incorporadas en develop y comprobadas manualmente. La promoción a pruebas y main queda registrada en Git.
 
-El reparto siguiente es una propuesta. Debe confirmarse entre los dos integrantes antes de iniciar los cambios.
+Desarrollo e integración realizados individualmente por Felipe Gómez Molina.
 
 ## HU-01 Registrar una incidencia
 
 Como responsable de mantenimiento, quiero registrar una incidencia con título, descripción y prioridad para organizar su atención.
 
-Responsable propuesto: Felipe Gómez Molina, propuesta por confirmar.
+Responsable de integración y comprobación: Felipe Gómez Molina (`FelipeGomez18`).
 
 Archivo de implementación: `js/features/hu01-registro.js`.
 
@@ -22,7 +22,7 @@ Criterios de aceptación:
 
 Como responsable de mantenimiento, quiero buscar por código, título o descripción y filtrar por estado para encontrar los reportes que necesito revisar.
 
-Responsable propuesto: Felipe Gómez Molina, propuesta por confirmar.
+Responsable de integración y comprobación: Felipe Gómez Molina (`FelipeGomez18`).
 
 Archivo de implementación: `js/features/hu02-consulta.js`.
 
@@ -36,7 +36,7 @@ Criterios de aceptación:
 
 Como responsable de mantenimiento, quiero cambiar el estado de una incidencia para comunicar si está pendiente, en proceso o resuelta.
 
-Responsable propuesto: Compañera por confirmar.
+Responsable de integración y comprobación: Felipe Gómez Molina (`FelipeGomez18`).
 
 Archivo de implementación: `js/features/hu03-estados.js`.
 
@@ -50,7 +50,7 @@ Criterios de aceptación:
 
 Como responsable de mantenimiento, quiero corregir el título, la descripción y la prioridad de un reporte para mantener información útil y precisa.
 
-Responsable propuesto: Compañera por confirmar.
+Responsable de integración y comprobación: Felipe Gómez Molina (`FelipeGomez18`).
 
 Archivo de implementación: `js/features/hu04-edicion.js`.
 
@@ -64,7 +64,7 @@ Criterios de aceptación:
 
 Como usuario de la aplicación, quiero recuperar mis incidencias y sus cambios al recargar la página para continuar el seguimiento en el mismo navegador.
 
-Responsable propuesto: Asignar implementación a un integrante y validación con pruebas al otro.
+Responsable de integración y comprobación: Felipe Gómez Molina (`FelipeGomez18`).
 
 Archivo de implementación: `js/features/hu05-persistencia.js`.
 
