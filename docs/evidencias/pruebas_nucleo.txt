@@ -1,0 +1,28 @@
+[32m✔ HU01 crea un código único y estado inicial pendiente [90m(3.661268ms)[39m[39m
+[32m✔ HU01 rechaza título vacío [90m(175.766636ms)[39m[39m
+[32m✔ HU01 rechaza descripciones cortas [90m(0.285492ms)[39m[39m
+[32m✔ HU01 rechaza prioridad fuera del catálogo [90m(0.199673ms)[39m[39m
+[32m✔ HU01 recorta espacios de entrada [90m(0.237553ms)[39m[39m
+[32m✔ HU02 busca sin distinguir mayúsculas o tildes [90m(0.414443ms)[39m[39m
+[32m✔ HU02 combina búsqueda y estado [90m(0.288127ms)[39m[39m
+[32m✔ HU02 muestra lista vacía sin coincidencias [90m(0.23587ms)[39m[39m
+[32m✔ HU02 consulta por identificador [90m(0.312353ms)[39m[39m
+[32m✔ HU03 cambia estado sin modificar el original [90m(0.442405ms)[39m[39m
+[32m✔ HU03 rechaza un estado desconocido [90m(0.282297ms)[39m[39m
+[32m✔ HU04 conserva identidad y fecha de creación [90m(0.279692ms)[39m[39m
+[32m✔ HU04 aplica las mismas validaciones del registro [90m(0.236361ms)[39m[39m
+[32m✔ HU05 conserva todos los campos al serializar [90m(1.47466ms)[39m[39m
+[32m✔ HU05 distingue almacenamiento ausente de lista vacía [90m(0.224248ms)[39m[39m
+[32m✔ HU05 rechaza JSON corrupto [90m(0.229108ms)[39m[39m
+[32m✔ HU05 rechaza versión desconocida [90m(0.199252ms)[39m[39m
+[32m✔ HU05 rechaza identificadores duplicados [90m(0.329385ms)[39m[39m
+[32m✔ HU05 rechaza estados manipulados [90m(0.28452ms)[39m[39m
+[32m✔ HU05 rechaza fechas inválidas [90m(0.230039ms)[39m[39m
+[34mℹ tests 20[39m
+[34mℹ suites 0[39m
+[34mℹ pass 20[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 304.571998[39m
